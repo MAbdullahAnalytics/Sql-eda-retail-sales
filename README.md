@@ -89,12 +89,11 @@ ORDER BY r.rank;
 
 ## Key Findings
 
-<!-- Replace each line below with a real result from your queries, then delete this comment. -->
-- Sales data covers **[X] years**, from [first order date] to [last order date].
-- Total sales: **[amount]** from **[number] orders** placed by **[number] customers**.
-- **[Category]** generates the most revenue: about [X]% of total sales.
-- Most customers are based in **[country]**.
-- The top product by revenue is **[product name]**.
+- Sales data covers **[4] years**, from [2010-12-29] to [2014-01-28].
+- Total sales: **[29,356,250]** from **[27659] orders** placed by **[18484] customers**.
+- **[Bikes]** generates the most revenue.
+- Most customers are based in **[USA]**.
+- The top product by revenue is **[Mountain-200 Black- 46]**.
 
 ## SQL Skills Demonstrated
 
